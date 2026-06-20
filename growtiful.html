@@ -1,0 +1,264 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Growitiful - Your Secret Garden Awaits</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#3a2b00",
+                        "secondary": "#805159",
+                        "surface-dim": "#fbd1c4",
+                        "outline": "#73796b",
+                        "primary-container": "#76a055",
+                        "inverse-primary": "#a7d482",
+                        "surface-tint": "#426824",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#43493c",
+                        "primary-fixed": "#c2f09c",
+                        "on-background": "#2c160e",
+                        "on-surface": "#2c160e",
+                        "secondary-container": "#ffc2cb",
+                        "surface-container-low": "#e7e9f0",
+                        "surface-container": "#ffe9e3",
+                        "on-tertiary-fixed": "#251a00",
+                        "primary": "#426824",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#c3c9b8",
+                        "secondary-fixed-dim": "#f3b7c0",
+                        "surface-container-high": "#ffe2da",
+                        "on-primary-fixed": "#0b2000",
+                        "tertiary": "#765b06",
+                        "primary-fixed-dim": "#a7d482",
+                        "tertiary-fixed-dim": "#e7c269",
+                        "on-secondary-container": "#7b4d55",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#594400",
+                        "inverse-surface": "#442a22",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#321018",
+                        "background": "#fafafa",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#163400",
+                        "surface-variant": "#ffdbd0",
+                        "surface-bright": "#fafafa",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#ffdf96",
+                        "secondary-fixed": "#ffd9de",
+                        "on-secondary-fixed-variant": "#653a42",
+                        "surface-container-highest": "#ffdbd0",
+                        "inverse-on-surface": "#ffede8",
+                        "surface": "#fafafa",
+                        "tertiary-container": "#b1903c",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#2b500d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "container-max": "600px",
+                        "gutter": "16px",
+                        "margin-tablet": "40px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-shadow {
+            box-shadow: 0 8px 24px rgba(93, 64, 55, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col bg-slate-50">
+<!-- TopNavBar -->
+<nav class="bg-background/80 backdrop-blur-md w-full top-0 border-b border-outline-variant/30 flex justify-between items-center px-margin-mobile md:px-margin-tablet py-4 sticky z-50">
+<div class="flex items-center gap-8">
+<img alt="Growitiful Logo" class="h-12 md:h-16 w-auto object-contain" src="assets/logo/logo.png">
+<ul class="hidden md:flex gap-6">
+<li class=""><a class="text-on-surface-variant font-medium hover:text-primary transition-colors text-label-lg font-label-lg" href="#features">Features</a></li>
+<li class=""><a class="text-on-surface-variant font-medium hover:text-primary transition-colors text-label-lg font-label-lg" href="#trailer">Trailer</a></li>
+</ul>
+</div>
+<div class="flex items-center gap-4">
+<a href="mailto:wojtekpe.studio+growtiful@gmail.com" class="hidden md:block text-on-surface-variant font-medium hover:text-primary transition-colors text-label-lg font-label-lg">
+	Support
+</a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full text-label-lg font-label-lg hover:bg-primary-container/90 transition-all border-b-2 border-primary-fixed-dim active:border-b-0 active:translate-y-[2px]">Download Now</button>
+</div>
+</nav>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-margin-tablet py-16 md:py-24 flex flex-col-reverse md:flex-row items-center gap-12 max-w-7xl mx-auto">
+<div class="flex-1 flex flex-col items-start gap-6">
+<h1 class="text-display-lg font-display-lg text-primary">Design your dream garden, play and relax</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-lg">
+                    From peaceful planting to exciting challenges, discover a relaxing space designed specifically for your growth.
+<div class="flex flex-col sm:flex-row gap-4 mt-4 w-full sm:w-auto">
+
+
+<div class="flex flex-wrap items-center justify-center gap-4">
+
+    <button class="flex items-center hover:-translate-y-1 transition-transform active:translate-y-0">
+        <img src="assets/download_buttons/android.svg" alt="Get it on Google Play" class="h-14 w-auto" />
+    </button>
+
+    <button class="flex items-center opacity-50 cursor-not-allowed">
+        <img src="assets/download_buttons/ios-soon.svg" alt="App Store (Coming Soon)" class="h-14 w-auto" />
+    </button>
+
+</div>
+
+
+</div>
+</div>
+<div class="flex-1 w-full flex justify-center items-center perspective-1000">
+<div class="relative w-[280px] h-[580px] md:w-[320px] md:h-[650px] bg-neutral-900 rounded-[3rem] border-[8px] border-neutral-800 soft-shadow overflow-hidden transform rotate-3 hover:rotate-0 transition-transform duration-700">
+<!-- Phone Notch/Dynamic Island -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-6 bg-neutral-800 rounded-b-2xl z-20"></div>
+<!-- Screen Content -->
+<div class="w-full h-full bg-surface-container overflow-hidden">
+<img alt="Growitiful Mobile Gameplay" class="w-full h-full object-cover" src="assets/images/photo1.png">
+</div>
+<!-- Reflection Overlay -->
+<div class="absolute inset-0 bg-gradient-to-tr from-white/10 to-transparent pointer-events-none"></div>
+</div>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="px-margin-mobile md:px-margin-tablet py-20 bg-slate-50" id="features"><div class="max-w-7xl mx-auto">
+<div class="text-center mb-12">
+<h2 class="text-headline-lg font-headline-lg text-primary mb-4">Blooming with Possibilities</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mx-auto">Discover a relaxing gameplay experience designed to let your creativity flourish in a stress-free environment.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6"><!-- Feature 1: Create Your Oasis (Hero Card - Spans 2 columns) -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-[2rem] overflow-hidden soft-shadow flex flex-col group hover:-translate-y-1 transition-transform duration-300">
+    <div class="h-[32rem] md:h-[40rem] w-full overflow-hidden">
+        <img alt="Create Your Oasis" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="assets/images/photo4.png">
+    </div>
+    <div class="p-8 border-t border-outline-variant/30">
+        <h3 class="text-headline-md font-headline-md text-primary mb-2">Create Your Oasis</h3>
+        <p class="text-body-md font-body-md text-on-surface-variant">Design intricate layouts, arrange pathways, and construct beautiful gardens tailored to your unique aesthetic.</p>
+    </div>
+</div>
+
+<!-- Feature 2: Trend-Setting Gardens (Vertical Card) -->
+<div class="bg-surface-container-lowest rounded-[2rem] overflow-hidden soft-shadow flex flex-col group hover:-translate-y-1 transition-transform duration-300">
+    <div class="h-64 md:h-full w-full overflow-hidden">
+        <img alt="Trend-Setting Gardens" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="assets/images/photo6.png">
+    </div>
+    <div class="p-6 border-t border-outline-variant/30">
+        <h3 class="text-headline-md font-headline-md text-primary mb-2">Trend-Setting Gardens</h3>
+        <p class="text-body-md font-body-md text-on-surface-variant">Participate in seasonal events and cultivate specific flora to match the latest trends.</p>
+    </div>
+</div>
+
+<!-- Feature 3: Relaxing Minigames (Vertical Card) -->
+<div class="bg-surface-container-lowest rounded-[2rem] overflow-hidden soft-shadow flex flex-col group hover:-translate-y-1 transition-transform duration-300">
+    <div class="h-64 md:h-full w-full overflow-hidden">
+        <img alt="Relaxing Minigames" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="assets/images/photo5.png">
+    </div>
+    <div class="p-6 border-t border-outline-variant/30">
+        <h3 class="text-headline-md font-headline-md text-primary mb-2">Relaxing Minigames</h3>
+        <p class="text-body-md font-body-md text-on-surface-variant">Engage in relaxing minigames to earn rewards and develop your garden even faster.</p>
+    </div>
+</div>
+
+<!-- Feature 4: Share Your Flora (Wide Bottom Card - Spans 2 columns) -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-[2rem] overflow-hidden soft-shadow flex flex-col group hover:-translate-y-1 transition-transform duration-300">
+    <div class="flex flex-col md:flex-row h-full">
+        <div class="p-8 flex-1 flex flex-col justify-center">
+            <h3 class="text-headline-md font-headline-md text-primary mb-2 flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary">favorite</span> Share Your Flora
+            </h3>
+            <p class="text-body-md font-body-md text-on-surface-variant">Snap a photo of your garden, gain unique flowers and engage with virutal social network!</p>
+        </div>
+        <div class="h-64 md:h-auto md:w-1/2 overflow-hidden border-t md:border-t-0 md:border-l border-outline-variant/30">
+            <img alt="FloraGram" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="assets/images/photo8.png">
+        </div>
+    </div>
+</div></div>
+</div></section>
+<!-- Video Section -->
+<section class="px-margin-mobile md:px-margin-tablet py-20 max-w-5xl mx-auto text-center" id="trailer">
+<h2 class="text-headline-lg font-headline-lg text-primary mb-8">Watch the Trailer</h2>
+<div class="aspect-video w-full rounded-[2rem] overflow-hidden soft-shadow bg-surface-variant relative flex items-center justify-center group cursor-pointer border-4 border-surface-container-lowest">
+<!-- Placeholder for Video -->
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-primary/20 transition-colors"></div>
+<div class="w-20 h-20 bg-surface-container-lowest rounded-full flex items-center justify-center z-10 soft-shadow text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[40px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-20 bg-surface-container-lowest overflow-hidden">
+<div class="px-margin-mobile md:px-margin-tablet max-w-7xl mx-auto mb-8">
+<h2 class="text-headline-lg font-headline-lg text-primary">A Glimpse into the Garden</h2>
+</div>
+<div class="flex gap-6 px-margin-mobile md:px-margin-tablet overflow-x-auto pb-8 snap-x snap-mandatory hide-scrollbar" style="scrollbar-width: none;">
+<div class="min-w-[80vw] md:min-w-[400px] h-[300px] rounded-2xl overflow-hidden soft-shadow snap-center shrink-0">
+<img alt="" class="w-full h-full object-cover" src="assets/images/photo1.png">
+</div>
+<div class="min-w-[80vw] md:min-w-[400px] h-[300px] rounded-2xl overflow-hidden soft-shadow snap-center shrink-0">
+<img alt="" class="w-full h-full object-cover" src="assets/images/photo10.png">
+</div>
+<div class="min-w-[80vw] md:min-w-[400px] h-[300px] rounded-2xl overflow-hidden soft-shadow snap-center shrink-0">
+<img alt="" class="w-full h-full object-cover" src="assets/images/photo4.png">
+</div>
+
+<div class="min-w-[80vw] md:min-w-[400px] h-[300px] rounded-2xl overflow-hidden soft-shadow snap-center shrink-0">
+<img alt="" class="w-full h-full object-cover" src="assets/images/photo11.png">
+</div>
+
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full border-t border-outline-variant flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-tablet py-12 gap-8">
+<img alt="Growitiful Logo" class="h-10 md:h-12 w-auto object-contain" src="assets/logo/logo.png">
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:underline text-label-sm font-label-sm opacity-80 hover:opacity-100" href="https://sites.google.com/view/growtiful/privacy-policy">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:underline text-label-sm font-label-sm opacity-80 hover:opacity-100" href="https://sites.google.com/view/growtiful/terms-of-service">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:underline text-label-sm font-label-sm opacity-80 hover:opacity-100" href="mailto:wojtekpe.studio+growtiful@gmail.com">Contact Us</a>
+</div>
+<div class="text-body-md font-body-md text-on-surface-variant text-center md:text-right">
+            © 2026 Wojtek Pe
+        </div>
+</footer>
+
+
+</body></html>
